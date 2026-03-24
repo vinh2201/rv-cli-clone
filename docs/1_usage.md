@@ -101,6 +101,12 @@ with the key `key1` and `key2` to `value1` and `value2` respectively, use the fo
 java -jar revanced-cli.jar patch -bp patches.rvp -e "Patch name" -Okey1=value1 -Okey2=value2 input.apk
 ```
 
+For example, to set option for the patch named Change package name (which have option name "Package name"), we can do like this:
+
+```bash
+java -jar revanced-cli.jar patch -bp patches.rvp -e "Change package name" -O"Package name"=app.android.abcd input.apk
+```
+
 If you want to set the option value to `null`, you can omit the value:
 
 ```bash
